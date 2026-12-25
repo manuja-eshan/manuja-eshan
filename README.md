@@ -142,6 +142,11 @@ student academic performance.
 
 ---
 
+## 🎓 Education
+
+- **Degree:** Software Engineering (Undergraduate)
+- **Studying at:** Java Institute
+- **Degree through:** IIC
 
 ## 📊 GitHub Statistics
 
