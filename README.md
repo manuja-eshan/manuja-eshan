@@ -117,16 +117,6 @@ and restaurant operations.
 - Online order processing
 - Responsive user interface
 
-### 🤖 Student Performance Prediction
-
-A machine learning project focused on predicting
-student academic performance.
-
-- Data preprocessing
-- Exploratory data analysis
-- Machine learning model training
-- Model evaluation
-
 ---
 
 ## 🎯 Areas of Interest
