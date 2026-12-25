@@ -23,8 +23,7 @@ Building Software. Solving Problems. Creating Impact.
 
 ## 👨‍💻 About Me
 
-I am a passionate Software Engineering undergraduate
-at IIC, a Full-Stack Developer, and the Founder of
+I am a passionate Software Engineering undergraduate, a Full-Stack Developer, and the Founder of
 MEKcode Software Solutions, based in Sri Lanka.
 
 I am passionate about developing modern, scalable,
@@ -145,8 +144,8 @@ student academic performance.
 ## 🎓 Education
 
 - **Degree:** Software Engineering (Undergraduate)
-- **Studying at:** Java Institute
-- **Degree through:** IIC
+- **Studying at:** Java Institute for Advanced Technology
+- **Degree through:** IIC University of Technology
 
 ## 📊 GitHub Statistics
 
